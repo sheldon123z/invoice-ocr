@@ -9,5 +9,5 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
-    "pyinstaller>=5.0.0",
+    "pyinstaller>=6.19.0",
 ]
